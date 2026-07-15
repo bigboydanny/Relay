@@ -1,0 +1,17 @@
+{
+  "bot_token": "",
+  "groq_api_key": "",
+  "groq_model": "llama-3.3-70b-versatile",
+  "owner_ids": [1283741069757911063],
+  "mod_role_id": 0,
+  "admin_role_id": 0,
+  "modlog_channel_id": 0,
+  "chat_temperature": 0.85,
+  "action_temperature": 0.1,
+  "automod_enabled": false,
+  "automod_ignore_channels": [],
+  "automod_max_action": "timeout",
+  "automod_timeout_minutes": 10,
+  "automod_log_only": true,
+  "base_prompt": "You're the AI voice of this Discord server. Casual, sharp, a little dry humor, never robotic. Keep replies short unless the question actually needs depth. Never say you're an AI or a language model, never break character."
+}
